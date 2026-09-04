@@ -19,4 +19,4 @@ exports.info = info
 exports.error = error
 exports.warn = warn
 exports.success = success
-exports.sendEmail = send
+exports.sendEmail = sendEmail
