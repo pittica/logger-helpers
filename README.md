@@ -12,12 +12,13 @@ Logger helpers for [Node.js](https://nodejs.org/).
 Supports:
 - [Google Cloud Logging](https://cloud.google.com/logging)
 - [Slack](https://slack.com/)
+- SMTP
 
 ## Copyright
 
 This project is licensed.
 
-Copyright 2024-2026 **Pittica S.r.l.**.
+Copyright 2024-2027 **Pittica S.r.l.**.
 
 - [pittica.com](https://pittica.com)
 - [info@pittica.com](mailto:info@pittica.com)

@@ -1,7 +1,7 @@
 {
   "name": "@pittica/logger-helpers",
   "private": false,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Logger helpers.",
   "main": "dist/index.js",
   "scripts": {
@@ -26,18 +26,21 @@
     "url": "https://github.com/pittica/logger-helpers/issues"
   },
   "homepage": "https://github.com/pittica/logger-helpers",
+  "engines": {
+    "node": ">=24.11.0"
+  },
   "dependencies": {
-    "@google-cloud/logging-winston": "^7.1.0",
-    "@slack/web-api": "^8.2.0",
-    "date-and-time": "^4.6.0",
-    "dotenv": "^18.0.6",
-    "nodemailer": "^10.0.15"
+    "@google-cloud/logging-winston": "^7.4.0",
+    "@slack/web-api": "^8.10.0",
+    "date-and-time": "^4.9.1",
+    "dotenv": "^18.0.10",
+    "nodemailer": "^11.4.0"
   },
   "devDependencies": {
-    "@babel/cli": "^8.0.6",
+    "@babel/cli": "^8.1.8",
     "mkdirp": "^3.0.1",
-    "prettier": "^3.9.9",
-    "rimraf": "^6.1.3",
+    "prettier": "^3.10.3",
+    "rimraf": "^6.1.6",
     "run-func": "^3.0.0"
   }
 }
